@@ -1,0 +1,48 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: v1.1-1
+      author: sara
+      changes:
+        - addColumn:
+            tableName: listing
+            columns:
+              - column:
+                  name: negotiable
+                  type: BOOLEAN
+        - addColumn:
+            tableName: listing
+            columns:
+              - column:
+                  name: street_address
+                  type: VARCHAR(255)
+        - addColumn:
+            tableName: listing
+            columns:
+              - column:
+                  name: city
+                  type: VARCHAR(100)
+        - addColumn:
+            tableName: listing
+            columns:
+              - column:
+                  name: postal_code
+                  type: VARCHAR(20)
+        - addColumn:
+            tableName: listing
+            columns:
+              - column:
+                  name: country
+                  type: VARCHAR(100)
+        - addColumn:
+            tableName: listing
+            columns:
+              - column:
+                  name: latitude
+                  type: DOUBLE
+        - addColumn:
+            tableName: listing
+            columns:
+              - column:
+                  name: longitude
+                  type: DOUBLE
